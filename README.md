@@ -1,12 +1,22 @@
-# 📈 FinSight — Smart Stock Event Impact Analyzer
+<!-- readme-refresh 2026-11 -->
+<div align="center">
 
+# 📰 Finsight
+
+**Measures how real-world events moved a stock**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" /> <img src="https://img.shields.io/badge/yfinance-720E9E?style=for-the-badge&logo=yahoo&logoColor=white" alt="yfinance" />
+
+</div>
+
+## ✨ Highlights
+
+- Event-driven analysis of price moves around market events
+- Sentiment-labelled events
+- Dark, minimal Streamlit dashboard
+
+<!-- body -->
 > **A dark, minimal fintech-style dashboard that connects market events with stock behavior — designed from an investor-first perspective.**
-
-![Python](https://img.shields.io/badge/Python-3.10+-blue?style=flat-square&logo=python)
-![Streamlit](https://img.shields.io/badge/Streamlit-Latest-red?style=flat-square&logo=streamlit)
-![Plotly](https://img.shields.io/badge/Plotly-Dark-636efa?style=flat-square&logo=plotly)
-![NLTK](https://img.shields.io/badge/NLTK-VADER-green?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-brightgreen?style=flat-square)
 
 ---
 
@@ -207,3 +217,7 @@ B.Tech + M.Tech (Dual Degree) — AI & Data Science | DAVV, Indore
 ---
 
 ⭐ Star this repo if you find it useful!
+
+---
+
+<div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
