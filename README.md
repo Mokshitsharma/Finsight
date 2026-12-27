@@ -9,6 +9,12 @@
 
 </div>
 
+<!-- headline -->
+- Pre-event, event-day and post-event returns plus sentiment, on one screen
+
+[**Live demo**](https://finsight-ai-invest-smart.streamlit.app/) · [**Research notes**](docs/RESEARCH_NOTES.md)
+<!-- /headline -->
+
 ## ✨ Highlights
 
 - Event-driven analysis of price moves around market events
@@ -187,17 +193,6 @@ Open browser at **http://localhost:8501**
 2. View live fundamentals (PE, EPS, ROE, Signal) in metric cards
 3. Analyze price trend and rolling volatility in the dual Plotly charts
 4. Scroll down to read event cards — each showing date, impact, sentiment, and description
-
----
-
-## 🔮 Future Improvements
-
-1. **Cumulative Abnormal Return (CAR)** — compare stock return vs NIFTY 50 benchmark return around each event window to isolate true event-driven alpha
-2. **Real-time news API** — replace manual CSV events with live NewsAPI / Google News RSS for auto event detection
-3. **Expand stock universe** — cover all 50 Nifty stocks with sector-wise event impact grouping
-4. **Multi-event comparison** — overlay multiple events on a single chart to compare impact magnitudes side-by-side
-5. **Streamlit Cloud deployment** — make the dashboard publicly accessible with a shareable URL
-6. **Statistical significance testing** — t-tests on event-window returns to confirm significance vs random noise
 
 ---
 
