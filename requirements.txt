@@ -1,9 +1,7 @@
-streamlit
-pandas
+streamlit>=1.50
+pandas>=2.2
 numpy
-yfinance
-matplotlib
-seaborn
 scipy
-nltk
 plotly
+yfinance>=0.2.60
+vaderSentiment

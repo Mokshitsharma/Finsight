@@ -1,9 +1,18 @@
 date,event,event_type,description,impact
-2020-03-24,COVID-19 Lockdown,Global,India announces nationwide lockdown,High
-2022-02-24,Russia-Ukraine War,Geopolitical,Global market shock due to war,High
-2023-02-01,Union Budget 2023,Economic,Indian government annual budget,Medium
-2023-03-10,US Banking Crisis,Global,Silicon Valley Bank collapse impact,High
-2023-09-18,Fed Rate Pause,Monetary,Federal Reserve pauses rate hikes,Medium
-2024-01-22,Ram Mandir Inauguration,Political,Ayodhya Ram Mandir inauguration,Low
-2024-02-01,Union Budget 2024,Economic,Interim budget before elections,Medium
-2024-06-04,Indian Election Results,Political,General election results declared,High
+2019-09-20,Corporate tax cut,Policy,"India cuts the base corporate tax rate to 22%, a big boost for company profits",High
+2020-03-25,COVID-19 lockdown,Global,"India announces a nationwide lockdown on the evening of 24 March; the pandemic crisis deepens",High
+2021-02-01,Union Budget 2021,Budget,"Growth budget with higher infrastructure spending and no new taxes",High
+2022-02-01,Union Budget 2022,Budget,"Budget raises capital spending and introduces a tax on digital assets",Medium
+2022-02-24,Russia invades Ukraine,Geopolitical,"War in Ukraine shocks markets across the world and pushes up oil prices",High
+2022-05-04,RBI surprise rate hike,Monetary,"RBI raises the repo rate by 40 basis points in an unscheduled meeting to fight inflation",High
+2023-02-01,Union Budget 2023,Budget,"Budget raises capital spending and gives income tax relief",Medium
+2023-03-13,US banking crisis,Global,"First Indian session after the collapse of Silicon Valley Bank on 10 March",High
+2023-09-21,Fed pauses rate hikes,Monetary,"First Indian session after the US Federal Reserve holds rates and warns they will stay high for longer",Medium
+2024-01-23,Ram Mandir inauguration,Political,"First session after the inauguration in Ayodhya; the exchanges were closed on 22 January",Low
+2024-02-01,Interim Budget 2024,Budget,"Interim budget before the general election with few changes",Low
+2024-06-04,General election results,Political,"The ruling party loses its own majority, an unexpected result that worries investors",High
+2024-07-23,Union Budget 2024,Budget,"Budget raises the tax on capital gains and on futures and options",Medium
+2025-02-01,Union Budget 2025,Budget,"Budget gives large income tax relief to the middle class; special Saturday session",Medium
+2025-02-07,RBI cuts rates,Monetary,"RBI cuts the repo rate by 25 basis points, the first cut in almost five years",Medium
+2025-04-03,US reciprocal tariffs,Geopolitical,"First Indian session after the United States announces tariffs on imports from most countries",High
+2025-06-06,RBI cuts rates by half a point,Monetary,"RBI cuts the repo rate by 50 basis points and lowers the cash reserve ratio, a larger boost than expected",High
